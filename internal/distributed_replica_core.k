@@ -1,4 +1,4 @@
-namespace core;
+namespace distributed_replica_core;
 
 import std;
 

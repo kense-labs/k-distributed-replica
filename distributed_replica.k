@@ -1,7 +1,7 @@
 namespace distributed_replica;
 
 import std;
-import .internal.core;
+import .internal.distributed_replica_core;
 
 struct LagReport {
     ok:       bool = false,
@@ -19,7 +19,7 @@ fn record_lag(primary_lsn: i64, replica_lsn: i64, max_lag: i64) -> LagReport {
     if primary_lsn < 0 || replica_lsn < 0 || max_lag < 0 || replica_lsn > primary_lsn {
         return LagReport { ok: false, rc: 1, lag: 0, readable: false };
     }
-    let lag = core::compute_lag(primary_lsn, replica_lsn);
+    let lag = distributed_replica_core::compute_lag(primary_lsn, replica_lsn);
     let fresh = lag <= max_lag;
     return LagReport { ok: true, rc: 0, lag: lag, readable: fresh };
 }
