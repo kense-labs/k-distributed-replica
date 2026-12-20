@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `e388af15a51e9e9d2ba7a4e2aa4d5b353f4b3c5c`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `cadcf918bcad4bd099863458c7b06159a75a12db`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为副本复制延迟跟踪与读新鲜度门禁，计算 primary_lsn - replica_lsn 并对比 max_lag 判定可读性，拒绝副本超前主库。
 - [独立判据及枚举](model.k) 生成 28 个观察值，期望为真的有 24 个，为假的有 4 个。
 - 输入边界为主库 LSN 5、副本 LSN 0..6 与最大允许延迟 0..3 共 28 组副本延迟跟踪。

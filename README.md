@@ -1,6 +1,6 @@
 # k-distributed-replica
 
-K0797 · 副本延迟跟踪 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0797 · 副本延迟跟踪 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 副本复制延迟跟踪与读新鲜度门禁，计算 primary_lsn - replica_lsn 并对比 max_lag 判定可读性，拒绝副本超前主库。
 
@@ -11,7 +11,7 @@ K0797 · 副本延迟跟踪 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import distributed_replica;`：
 
 ```sh
-k add kense-labs/k-distributed-replica --version "^0.1.0"
+k add kense-labs/k-distributed-replica --version "^0.1.1"
 k lock
 k audit
 ```
